@@ -1,5 +1,7 @@
 # Instrumented Job Hunt
 
+**How it was built:** Designed and directed by the author, built with Claude Code. Tests, run in CI, decide when it is done.
+
 **Live dashboard: https://aleks-drozy.github.io/job-hunt-analytics/**
 
 A month of one graduate's job search and AI-assistant operations, parsed from private markdown into an anonymised public dataset, analysed in SQL, published as a static page.
