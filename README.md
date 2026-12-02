@@ -1,6 +1,6 @@
 # Instrumented Job Hunt
 
-**How it was built:** Designed and directed by the author, built with Claude Code. Tests, run in CI, decide when it is done.
+**How it was built:** Directed by the author. Designed and built with Claude Code. Tests, run in CI, decide when it is done.
 
 **Live dashboard: https://aleks-drozy.github.io/job-hunt-analytics/**
 
